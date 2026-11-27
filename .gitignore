@@ -1,0 +1,7 @@
+src/*.o
+sysguard
+scripts/load_gen
+logs/*.log
+logs/*.html
+logs/bench/*.csv
+logs/exp/*
